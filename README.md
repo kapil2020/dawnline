@@ -7,14 +7,7 @@ A cycling route planner for Bengaluru and the hills around it, from Nandi Hills 
 - **Refill stops:** tea stalls, bakeries, darshinis, petrol pumps, shops, drinking water and toilets along the route, with refills planned for the bottles you carry and a breakfast stop on longer rides.
 - **Ten Bengaluru classics**, climbs, turn-by-turn cues, a 3D flyover, GPX/TCX export for Garmin, Wahoo and Strava, and saved rides (kept in your browser).
 
-## Hosting on GitHub Pages
 
-1. Create a new **public** repository on GitHub (for example `dawnline`).
-2. Upload everything in this folder to it, keeping the `d` folder as it is.
-3. In the repository, open **Settings → Pages**. Under "Build and deployment", choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. After a minute or two the site is live at `https://<your-username>.github.io/dawnline/`.
-
-The site is about 15 MB. The first visit downloads it, and browsers cache it after that.
 
 ## Data and credits
 
@@ -52,4 +45,4 @@ echo '{"built": "OpenStreetMap data of <date>", "junctions": "<count>"}' > data/
 python3 tools/assemble.py data . --standalone
 ```
 
-`assemble.py` writes `index.html` and refreshes `d/`. Commit both, and GitHub Pages updates the site.
+`assemble.py` writes `index.html` and refreshes `d/`. 
